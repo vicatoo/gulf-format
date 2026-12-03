@@ -1,0 +1,30 @@
+{
+  "name": "@vicatoo/gulf-format",
+  "version": "1.0.0",
+  "description": "Format Gulf (GCC) currencies and phone numbers correctly: 3-decimal dinars and rials, Arabic digits, E.164 phones. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["gulf", "gcc", "arabic", "currency", "omr", "kwd", "bhd", "aed", "sar", "qar", "phone", "e164", "rtl"],
+  "license": "MIT",
+  "author": "Vicatoo, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vicatoo/gulf-format.git"
+  },
+  "homepage": "https://github.com/vicatoo/gulf-format#readme",
+  "bugs": "https://github.com/vicatoo/gulf-format/issues"
+}
